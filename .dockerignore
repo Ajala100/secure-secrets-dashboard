@@ -1,0 +1,11 @@
+.git
+.github
+.idea
+.vscode
+target
+*.iml
+.env
+.env.*
+*.tfstate
+*.tfstate.*
+.terraform

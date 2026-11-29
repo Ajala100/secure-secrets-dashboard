@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: secure-secrets-dashboard
+  thymeleaf:
+    cache: true
+
+aws:
+  region: ${AWS_REGION:us-east-1}
+  secrets-manager:
+    enabled: ${AWS_SECRETS_MANAGER_ENABLED:false}
+    name-prefix: ${SECRET_NAME_PREFIX:}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+server:
+  port: ${PORT:8080}
